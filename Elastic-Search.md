@@ -1,6 +1,6 @@
-1.Elastic search 설치하기
+## 1. Elastic search 설치하기
 
-2.Elastic search
+## 2. Elastic search
 ### POST
 * curl -XPOST localhost:9200/classes/class/1/ -d '
 * curl -XPOST localhost:9200/classes/class/1?pretty -H 'Content-Type: application/json' -d '
